@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: white;
+        }
+
+        /* Header */
+        .header {
+            position: absolute;
+            top: 30px;
+            left: 40px;
+            right: 40px;
+
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        /* Logo */
+        .logo {
+            width: 80px;
+            height: 80px;
+            object-fit: contain;
+        }
+
+        /* Top-right button */
+        .header-button {
+            padding: 12px 25px;
+            font-size: 18px;
+            text-decoration: none;
+            color: white;
+            background-color: #071b4d;
+            border-radius: 8px;
+        }
+
+        .header-button:hover {
+            background-color: #0d2d7a;
+        }
+
+        /* Hero section */
+        .hero {
+            text-align: center;
+            padding-top: 110px;
+        }
+
+        .hero h1 {
+            font-size: 68px;
+            font-weight: 700;
+            color: #071b4d;
+            margin-bottom: 40px;
+        }
+
+        .hero p {
+            font-size: 34px;
+            color: #111;
+            margin-bottom: 90px;
+        }
+
+        /* Profile image */
+        .profile-image {
+            width: 320px;
+            height: 320px;
+            object-fit: contain;
+        }
+
+        /* Mobile screen */
+        @media (max-width: 768px) {
+
+            .header {
+                top: 20px;
+                left: 20px;
+                right: 20px;
+            }
+
+            .logo {
+                width: 60px;
+                height: 60px;
+            }
+
+            .header-button {
+                padding: 9px 16px;
+                font-size: 15px;
+            }
+
+            .hero {
+                padding: 120px 20px 0;
+            }
+
+            .hero h1 {
+                font-size: 40px;
+            }
+
+            .hero p {
+                font-size: 22px;
+                margin-bottom: 60px;
+            }
+
+            .profile-image {
+                width: 250px;
+                height: 250px;
+            }
+        }
+    </style>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <div class="header">
+
+        <!-- Logo -->
+        <img src="/img/img 1.png" alt="My Logo" class="logo">
+
+        <!-- Top-right button -->
+        <a href="contact.html" class="header-button">
+            Contact Me
+        </a>
+
+    </div>
+
+
+    <!-- Hero Section -->
+    <div class="hero">
+
+        <h1>Fullstack Developer and Video Editor</h1>
+
+        <p>
+            I edit videos and code simple things, and I love what I do.
+        </p>
+
+        <img 
+            src="/img/WhatsApp Image 2026-08-20 at 3.29.57 PM.png"
+            alt="Profile illustration"
+            class="profile-image"
+        >
+
+    </div>
+    <br>
+
+    <div class="container">
+        <div class="row">
+            <div class="col-3"></div>
+
+            <div class="col-3">
+                <div class="card">
+  <img src="/img/Screenshot 2026-08-22 082835.png" class="card-img-top" alt="...">
+
+  <div class="card-body">
+    <h5 class="card-title">Fullstack work</h5>
+    <p class="card-text">You can see my portfolio which is related to Fullstack.</p>
+    <a href="#" class="btn btn-primary">See in detail</a>
+  </div>
+</div>
+
+            </div>
+
+            <div class="col-3">
+                <div class="card">
+  <img src="/img/Screenshot 2.png" class="card-img-top" alt="...">
+
+  <div class="card-body">
+    <h5 class="card-title">Video editings</h5>
+    <p class="card-text">You can see my portfolio which is related to video editing.</p>
+    <a href="#" class="btn btn-primary">See in detail</a>
+  </div>
+</div>
+
+            </div>
+
+        </div>
+
+    </div>
+   
+    <footer class="mt-5 py-5 text-white" style="background-color: #071b4d;">
+    <div class="container">
+        <div class="row text-center text-md-start">
+
+            <!-- About -->
+            <div class="col-md-4 mb-4">
+                <h4 class="fw-bold">My Portfolio</h4>
+                <p class="text-light">
+                    Fullstack Developer & Video Editor
+                </p>
+                <p class="text-light">
+                    I create websites, edit videos, and love bringing
+                    creative ideas to life.
+                </p>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="col-md-4 mb-4">
+                <h5 class="fw-bold">Quick Links</h5>
+
+                <a href="index.html"
+                   class="d-block text-white text-decoration-none mb-2">
+                    Home
+                </a>
+
+                <a href="about.html"
+                   class="d-block text-white text-decoration-none mb-2">
+                    About
+                </a>
+
+                <a href="projects.html"
+                   class="d-block text-white text-decoration-none mb-2">
+                    Projects
+                </a>
+
+                <a href="contact.html"
+                   class="d-block text-white text-decoration-none">
+                    Contact
+                </a>
+            </div>
+
+            <!-- Contact -->
+            <div class="col-md-4 mb-4">
+                <h5 class="fw-bold">Let's Connect</h5>
+
+                <p class="mb-2">📧 shaniththaruka@email.com</p>
+                <p class="mb-3">📱 +94 71 720 8778</p>
+
+                <a href="#"
+                   class="btn btn-outline-light btn-sm me-2">
+                    Facebook
+                </a>
+
+                <a href="#"
+                   class="btn btn-outline-light btn-sm me-2">
+                    LinkedIn
+                </a>
+
+                <a href="#"
+                   class="btn btn-outline-light btn-sm">
+                    GitHub
+                </a>
+            </div>
+
+        </div>
+
+        <hr class="border-light">
+
+        <div class="text-center">
+            <p class="mb-0">
+                © 2026 My Portfolio. All Rights Reserved.
+            </p>
+        </div>
+    </div>
+</footer>
+
+   
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+
+</html>
